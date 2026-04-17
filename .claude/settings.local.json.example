@@ -1,0 +1,9 @@
+{
+  "_comment": "Copy this file to .claude/settings.local.json and fill in the secrets. settings.local.json is gitignored.",
+  "env": {
+    "WP_SITE_A_USER": "your-wp-username-for-misonofarmersclub",
+    "WP_SITE_A_APP_PASS": "xxxx xxxx xxxx xxxx xxxx xxxx",
+    "WP_SITE_B_USER": "your-wp-username-for-cryptovalley",
+    "WP_SITE_B_APP_PASS": "xxxx xxxx xxxx xxxx xxxx xxxx"
+  }
+}
