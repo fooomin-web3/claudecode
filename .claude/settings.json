@@ -1,5 +1,11 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "env": {
+    "WP_SITE_A_NAME": "misonofarmersclub",
+    "WP_SITE_A_URL": "https://misonofarmersclub.jp",
+    "WP_SITE_B_NAME": "cryptovalley",
+    "WP_SITE_B_URL": "https://cryptovalley.jp"
+  },
   "permissions": {
     "allow": [
       "Bash(python3:*)",
@@ -7,10 +13,15 @@
       "Bash(pip3:*)"
     ]
   },
-  "env": {
-    "WP_SITE_A_NAME": "misonofarmersclub",
-    "WP_SITE_A_URL": "https://misonofarmersclub.jp",
-    "WP_SITE_B_NAME": "cryptovalley",
-    "WP_SITE_B_URL": "https://cryptovalley.jp"
+  "extraKnownMarketplaces": {
+    "openai-codex": {
+      "source": {
+        "source": "github",
+        "repo": "openai/codex-plugin-cc"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "codex@openai-codex": true
   }
 }
